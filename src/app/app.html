@@ -1,0 +1,39 @@
+<h2>Full List of Users</h2>
+
+<table class="users-table">
+  <tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Username</th>
+    <th>Email</th>
+    <th>Website</th>
+  </tr>
+  <tr *ngFor="let user of httpusers">
+    <td>{{ user.id }}</td>
+    <td>{{ user.name }}</td>
+    <td>{{ user.username }}</td>
+    <td>{{ user.email }}</td>
+    <td>{{ user.website }}</td>
+  </tr>
+</table>
+
+<hr />
+
+<h2>Limited Users</h2>
+
+<table class="users-table">
+  <tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Username</th>
+    <th>Email</th>
+    <th>Website</th>
+  </tr>
+  <tr *ngFor="let user of httpusers | slice:0:5">
+    <td>{{ user.id }}</td>
+    <td>{{ user.name }}</td>
+    <td>{{ user.username }}</td>
+    <td>{{ user.email }}</td>
+    <td>{{ user.website }}</td>
+  </tr>
+</table>

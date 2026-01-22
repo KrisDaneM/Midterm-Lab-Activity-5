@@ -1,0 +1,32 @@
+h2 {
+  text-align: center;
+  margin-top: 20px;
+  color: #333;
+  font-family: Arial, sans-serif;
+}
+
+.users-table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+}
+
+.users-table th, .users-table td {
+  border: 1px solid #999;
+  padding: 10px 15px;
+  text-align: center;
+}
+
+.users-table th {
+  background-color: #007BFF;
+  color: white;
+}
+
+.users-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.users-table tr:hover {
+  background-color: #e0e0e0;
+}
